@@ -10,7 +10,7 @@
 <a href="https://github.com/suchitchopade3110-arch/NotAFlop"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/job-notaflop-dark.svg?v=9e9394ea"><img src="./cards/job-notaflop-light.svg?v=56db8063" width="32.5%" alt="NOTAFLOP: 11 agents stress-test a startup pitch in under 30 seconds."></picture></a>
 <a href="https://suchitdev.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/job-sourcetrace-dark.svg?v=480666af"><img src="./cards/job-sourcetrace-light.svg?v=d687025d" width="32.5%" alt="SOURCETRACE: Turns air-quality sensor spikes into street-level inspection leads."></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg?v=dccf93a0"><img src="./cards/activity-light.svg?v=a53d594c" width="100%" alt="693 contributions in the last 12 months"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg?v=c84a56a1"><img src="./cards/activity-light.svg?v=004b4fa4" width="100%" alt="693 contributions in the last 12 months"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kit-dark.svg?v=20197a86"><img src="./cards/kit-light.svg?v=ec425c0e" width="100%" alt="Toolkit: AI / ML, BACKEND, FRONTEND, DATA, INFRA"></picture>
 
